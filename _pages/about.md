@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a fourth-year PhD student in [Operations Management and Statistics](https://www.rotman.utoronto.ca/programs/phd-program/major-areas-of-study/opm-accordions/) at the University of Toronto, Rotman School of Management, where I am fortunate to be advised by [Azarakhsh Malekian](https://discover.research.utoronto.ca/22380-azarakhsh-malekian) and [Ming Hu](https://discover.research.utoronto.ca/21567-ming-hu). 
+I am a fifth-year PhD student in [Operations Management and Statistics](https://www.rotman.utoronto.ca/programs/phd-program/major-areas-of-study/opm-accordions/) at the University of Toronto, Rotman School of Management, where I am fortunate to be advised by [Azarakhsh Malekian](https://discover.research.utoronto.ca/22380-azarakhsh-malekian) and [Ming Hu](https://discover.research.utoronto.ca/21567-ming-hu). 
 
 I am broadly interested in revenue management and mechanism design, with a focus on the significance of limited additional information in markets from both the supply and demand sides. I investigate how limited price experimentation improves pricing performance, how coarse post-allocation signals about buyers’ valuations affect selling mechanisms and revenue, and how buyers’ costly value inspection influences revenue and buyer surplus. 
 
