@@ -15,14 +15,13 @@ redirect_from:
     <p class="affiliation">PhD candidate · Rotman School of Management<br>University of Toronto</p>
     <p class="research-focus">Revenue management and mechanism design<br>under limited information.</p>
     <div class="profile-actions">
-  <a class="button" href="{{ '/assets/Ali-Daei-Naby-CV-Nov.pdf' | relative_url }}">
-    Curriculum vitae <span class="file-type">PDF</span>
-  </a>
-  <a class="text-link" href="mailto:{{ site.author.email }}">Email</a>
-  <a class="text-link" href="{{ site.author.googlescholar }}">Google Scholar</a>
-  <a class="text-link" href="{{ site.author.orcid }}">ORCID</a>
-  <a class="text-link" href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
-</div>
+      <a class="button" href="{{ '/assets/Ali-Daei-Naby-CV-Nov.pdf' | relative_url }}">Curriculum vitae <span class="file-type">PDF</span></a>
+      <a class="text-link" href="mailto:{{ site.author.email }}">Email</a>
+      <a class="text-link" href="{{ site.author.googlescholar }}">Google Scholar</a>
+      <a class="text-link" href="{{ site.author.orcid }}">ORCID</a>
+      <a class="text-link" href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
+    </div>
+  </div>
   <figure class="portrait">
     <div class="portrait-frame">
       <img src="{{ '/images/ali-daei-naby-portrait.jpg' | relative_url }}" alt="Ali Daei Naby" width="1280" height="939" fetchpriority="high">
