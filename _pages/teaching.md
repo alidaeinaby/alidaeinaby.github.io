@@ -9,7 +9,7 @@ author_profile: false
   <div class="section-label"><h1 id="teaching-heading">Teaching</h1></div>
   <div class="cv-list">
     <div><h2>Teaching Assistant</h2><p class="coauthors">Rotman School of Management</p>
-      <ul><li>Data Science for Managers (MBA Core), Spring 2026</li><li>Operations Management (undergraduate), Fall 2023 and Fall 2025</li><li>MMA Practicum (MMA Core), Spring 2024 and Spring 2025</li><li>Management Analytics (MMA Core), Fall 2023</li><li>Analytics for Marketing Strategy (MMA Core), Spring 2023</li></ul>
+      <ul><li>Supply Chain Management (MBA), Summer 2026</li><li>Data Science for Managers (MBA), Spring 2026</li><li>Operations Management (undergraduate), Fall 2023 and Fall 2025</li><li>MMA Practicum (MMA), Spring 2024 and Spring 2025</li><li>Management Analytics (MMA), Fall 2023</li><li>Analytics for Marketing Strategy (MMA), Spring 2023</li></ul>
     </div>
     <div><h2>Teaching Assistant</h2><p class="coauthors">Sharif University of Technology</p>
       <ul><li>Applied Stochastic Processes (graduate), Spring 2022</li><li>Introduction to Probability Theory (graduate), Spring 2022</li><li>Real Analysis (graduate), Fall 2021</li><li>Stochastic Analysis (graduate), Spring 2021</li></ul>
