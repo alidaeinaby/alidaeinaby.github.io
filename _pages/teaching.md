@@ -6,18 +6,7 @@ description: "Teaching experience of Ali Daei Naby."
 author_profile: false
 ---
 <style>
-  .teaching.section-grid {
-  grid-template-columns: 200px minmax(0, 1fr);
-  column-gap: 2.5rem;
-}
-
-@media (max-width: 768px) {
-  .teaching.section-grid {
-    grid-template-columns: 1fr;
-    row-gap: 1.25rem;
-  }
-}
-  .teaching .section-label h1 {
+  .teaching .section-label h2 {
     margin: 0;
   }
   .teaching .cv-list {
@@ -39,10 +28,9 @@ author_profile: false
     margin-top: 0.3rem;
   }
 </style>
-
 <section class="teaching section-grid" aria-labelledby="teaching-heading">
   <div class="section-label">
-    <h1 id="teaching-heading">Teaching</h1>
+    <h2 id="teaching-heading">Teaching</h2>
   </div>
   <div class="cv-list">
     <div>
