@@ -6,6 +6,17 @@ description: "Teaching experience of Ali Daei Naby."
 author_profile: false
 ---
 <style>
+  .teaching.section-grid {
+  grid-template-columns: 200px minmax(0, 1fr);
+  column-gap: 2.5rem;
+}
+
+@media (max-width: 768px) {
+  .teaching.section-grid {
+    grid-template-columns: 1fr;
+    row-gap: 1.25rem;
+  }
+}
   .teaching .section-label h1 {
     margin: 0;
   }
