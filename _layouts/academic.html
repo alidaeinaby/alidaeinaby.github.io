@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="{{ site.locale | default: 'en-US' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/images/ali-daei-naby-portrait.jpg' | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-name" href="{{ '/' | relative_url }}" aria-label="Ali Daei Naby home">Ali Daei Naby</a>
+      <nav aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}#welcome">About</a>
+        <a href="{{ '/' | relative_url }}#news">News</a>
+        <a href="{{ '/' | relative_url }}#publications-and-working-papers">Research</a>
+        <a href="{{ '/teaching/' | relative_url }}">Teaching</a>
+        <a href="{{ '/service/' | relative_url }}">Service</a>
+        <a href="{{ '/assets/Ali-Daei-Naby-CV-Nov.pdf' | relative_url }}">CV <span class="file-type">PDF</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">{{ content }}</main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© {{ site.time | date: '%Y' }} Ali Daei Naby</p>
+      <a href="{{ '/sitemap/' | relative_url }}">Sitemap</a>
+      <p class="credits">Powered by <a href="https://jekyllrb.com/">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/">Minimal Mistakes</a>.</p>
+      <p class="updated">Site last updated {{ site.time | date: '%Y-%m-%d' }}</p>
+    </div>
+  </footer>
+</body>
+</html>
