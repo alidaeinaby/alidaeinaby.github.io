@@ -15,10 +15,14 @@ redirect_from:
     <p class="affiliation">PhD candidate · Rotman School of Management<br>University of Toronto</p>
     <p class="research-focus">Revenue management and mechanism design<br>under limited information.</p>
     <div class="profile-actions">
-      <a class="button" href="{{ '/assets/Ali-Daei-Naby-CV-Nov.pdf' | relative_url }}">Curriculum vitae <span class="file-type">PDF</span></a>
-      <a class="text-link" href="mailto:{{ site.author.email }}">Email</a>
-    </div>
-  </div>
+  <a class="button" href="{{ '/assets/Ali-Daei-Naby-CV-Nov.pdf' | relative_url }}">
+    Curriculum vitae <span class="file-type">PDF</span>
+  </a>
+  <a class="text-link" href="mailto:{{ site.author.email }}">Email</a>
+  <a class="text-link" href="{{ site.author.googlescholar }}">Google Scholar</a>
+  <a class="text-link" href="{{ site.author.orcid }}">ORCID</a>
+  <a class="text-link" href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
+</div>
   <figure class="portrait">
     <div class="portrait-frame">
       <img src="{{ '/images/ali-daei-naby-portrait.jpg' | relative_url }}" alt="Ali Daei Naby" width="1280" height="939" fetchpriority="high">
@@ -66,15 +70,4 @@ redirect_from:
 <section class="ongoing section-grid" id="ongoing-work" aria-labelledby="ongoing-heading">
   <div class="section-label"><h2 id="ongoing-heading">Ongoing work</h2></div>
   <div><h3>Digital Art Collection Design</h3><p class="coauthors">with Ming Hu and Zhoupeng (Jack) Zhang</p></div>
-</section>
-<section class="contact section-grid" id="contact" aria-labelledby="contact-heading">
-  <div class="section-label"><h2 id="contact-heading">Contact</h2></div>
-  <div><a class="contact-email" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
-    <p>Rotman School of Management · University of Toronto</p>
-    <ul class="social-links" aria-label="Academic and professional profiles">
-      <li><a href="{{ site.author.googlescholar }}">Google Scholar</a></li>
-      <li><a href="{{ site.author.orcid }}">ORCID</a></li>
-      <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a></li>
-    </ul>
-  </div>
 </section>
