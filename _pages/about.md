@@ -47,8 +47,8 @@ redirect_from:
 </article><article class="paper" aria-labelledby="paper-2">
   <p class="paper-status">Under review</p>
   <h3 id="paper-2"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6220718">Optimal Mechanism Design with Post-Allocation Signal</a></h3>
-  <p class="paper-note">Accepted at the 27th ACM Conference on Economics and Computation (EC 2026)</p>
   <p class="coauthors">with Saeed Alaei, Ali Makhdoumi, and Azarakhsh Malekian</p>
+  <p class="paper-note">Accepted at the 27th ACM Conference on Economics and Computation (EC 2026)</p>
   
   <ul class="paper-awards"><li><strong>Second Place</strong> 2026 <em>Michael H. Rothkopf Junior Researcher Paper Prize</em></li></ul>
 </article><article class="paper" aria-labelledby="paper-3">
